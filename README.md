@@ -1,5 +1,9 @@
 # ReviewGuard AI – Review Verification Using AI
 
+🚀 **[LIVE DEMO – Try the Application](https://reviewguard-surya.streamlit.app/)**
+
+💻 **[GitHub Repository](https://github.com/suryavr6/Review-Verification-Using-AI)**
+
 An AI-powered review analysis system that classifies product reviews as **Computer-Generated (CG)** or **Original (OR)** using Natural Language Processing and Machine Learning.
 
 ReviewGuard AI helps users analyze review text, identify potentially suspicious patterns, examine sentiment, and generate analysis reports through an interactive Streamlit dashboard.
